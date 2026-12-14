@@ -1,3 +1,5 @@
+// This was AI generated
+
 window.onload = function() {
     ScrollReveal().reveal('site');
 }
@@ -27,5 +29,5 @@ themeToggleBtn.addEventListener('click', () => {
 });
 
 function updateButtonText(theme) {
-    themeToggleBtn.textContent = theme === 'dark' ? '☀️ Light Mode' : '🌙 Dark Mode';
+    themeToggleBtn.textContent = theme === 'dark' ? 'Light Mode' : 'Dark Mode';
 }
